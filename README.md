@@ -48,9 +48,16 @@ Share your phone's internet — with its VPN, DNS and proxy — to your PC over 
 [Repository](https://github.com/rconpilot/NexLink) · [Release v0.3.1](https://github.com/rconpilot/NexLink/releases/tag/v0.3.1)
 
 
+### SnapOCR + SnapText — text from any photo or page, on-device
+
+SnapOCR is an Android app that captures text from photos with the camera and extracts it on-device with ML Kit OCR — tap lines or blocks to copy them. SnapText is its Chrome companion (Manifest V3): snip any region of a page or extract text from any image with local Tesseract.js OCR. No backend, no data leaves the device.
+
+[SnapOCR](https://github.com/rconpilot/SnapOCR) · [SnapOCR v1.0.0](https://github.com/rconpilot/SnapOCR/releases/tag/v1.0.0) · [SnapText](https://github.com/rconpilot/SnapText) · [SnapText v1.0.0](https://github.com/rconpilot/SnapText/releases/tag/v1.0.0)
+
+
 ## Stack
 
-Java 21 · TypeScript · Python · Rust · Paper API · MCP · Tauri
+Java 21 · Kotlin · TypeScript · JavaScript · Python · Rust · Paper API · MCP · Tauri
 
 
 ## Stats
