@@ -36,7 +36,7 @@ An MCP server that lets AI agents run a Paper server safely — tiered tools, a 
 
 A framework built on BetterModel that turns custom models into interactive Minecraft blocks — animations, interactions and configurable requirements, all defined in YAML.
 
-[Repository](https://github.com/rconpilot/ModelFramework)
+[Repository](https://github.com/rconpilot/ModelFramework) · [Release v1.1.0](https://github.com/rconpilot/ModelFramework/releases/tag/v1.1.0)
 
 
 ### NexLink — your phone's internet, on your PC
@@ -54,9 +54,14 @@ SnapOCR is an Android app that captures text from photos with the camera and ext
 
 [SnapOCR](https://github.com/rconpilot/SnapOCR) · [SnapOCR v1.0.0](https://github.com/rconpilot/SnapOCR/releases/tag/v1.0.0) · [SnapText](https://github.com/rconpilot/SnapText) · [SnapText v1.0.0](https://github.com/rconpilot/SnapText/releases/tag/v1.0.0)
 
+### DriveFetch + OfflineYar — browser tools that save things for you
+
+DriveFetch saves any downloadable file straight into your Google Drive without using your own connection: a server fetches the file, uploads it in resumable chunks, and only marks the transfer done when size and MD5 match Google's checksum — with automatic failover to a relay when a source blocks the main server. OfflineYar is its reading companion: it saves any web page as a single self-contained snapshot you can open offline.
+
+[DriveFetch](https://github.com/rconpilot/DriveFetch) · [DriveFetch v1.1.0](https://github.com/rconpilot/DriveFetch/releases/tag/v1.1.0) · [OfflineYar](https://github.com/rconpilot/OfflineYar) · [OfflineYar v1.0.1](https://github.com/rconpilot/OfflineYar/releases/tag/v1.0.1)
+
 
 ## Stack
-
 Java 21 · Kotlin · TypeScript · JavaScript · Python · Rust · Paper API · MCP · Tauri
 
 
