@@ -36,7 +36,7 @@ An MCP server that lets AI agents run a Paper server safely — tiered tools, a 
 
 A framework built on BetterModel that turns custom models into interactive Minecraft blocks — animations, interactions and configurable requirements, all defined in YAML.
 
-[Repository](https://github.com/rconpilot/ModelFramework) · [Release v1.1.0](https://github.com/rconpilot/ModelFramework/releases/tag/v1.1.0)
+[Repository](https://github.com/rconpilot/ModelFramework) · [Release v1.1.1](https://github.com/rconpilot/ModelFramework/releases/tag/v1.1.1)
 
 
 ### NexLink — your phone's internet, on your PC
