@@ -1,16 +1,22 @@
+# Hey, I'm Abol — I build Minecraft × AI tooling
+
+
 🌐 **Projects:** [rconpilot.github.io](https://rconpilot.github.io/)
 
 📺 **YouTube:** [StickLadder](https://www.youtube.com/@StickLadder)
 
-Plugins and tools for Paper servers and AI workflows — real software, tested end-to-end, released in the open. Every project below is built and verified against live systems, not just code review.
+
+Plugins and tools for Paper servers and AI workflows — real software, tested end-to-end, released in the open. No demos, no vaporware.
+
 
 ## Featured projects
+
 
 ### LiveMarket — a living market for survival servers
 
 ![LiveMarket shop GUI, captured in game](https://rconpilot.github.io/livemarket-shop.png)
 
-A Paper plugin whose shop prices move with real supply & demand, saturate against farming, and drift toward market equilibrium over time — with a full in-game shop GUI, player shops, and a SQLite/MySQL economy.
+A Paper plugin whose shop prices move with real supply & demand, saturate against farming, and drift back to base over time. Chest GUI with price charts, per-item volatility, crash-safe persistence, price alerts, PlaceholderAPI support, and a trading pause for admins.
 
 [Repository](https://github.com/rconpilot/LiveMarket) · [Release v0.7.0](https://github.com/rconpilot/LiveMarket/releases/tag/v0.7.0)
 
@@ -19,16 +25,16 @@ A Paper plugin whose shop prices move with real supply & demand, saturate agains
 
 ![PaperPilot Studio overview](https://rconpilot.github.io/paperpilot-studio.gif)
 
-An MCP server that lets AI agents run a Paper server safely — tiered tools, a command allowlist and confirmation gates, structured audit logs — plus Studio, a desktop cockpit for your server, players, and agent sessions.
+An MCP server that lets AI agents run a Paper server safely — tiered tools, a command allowlist and confirmation gates, structured audit logs — plus Studio, a desktop cockpit for your server, players, and agent sessions. Built so an AI can operate a live server without being able to break it.
 
-[Repository](https://github.com/rconpilot/PaperPilot) · [Studio 2.1.0 (Tauri)](https://github.com/rconpilot/PaperPilot/releases/tag/studio-2.1.0)
+[Repository](https://github.com/rconpilot/PaperPilot) · [Studio 2.1.0 (Tauri)](https://github.com/rconpilot/PaperPilot/releases/tag/studio-tauri-v2.1.0)
 
 
 ### ModelFramework — custom models as interactive blocks
 
 ![ModelFramework demo](https://rconpilot.github.io/modelframework-demo.gif)
 
-A framework built on BetterModel that turns custom models into interactive Minecraft blocks — animated, clickable, with per-model hitboxes and state. Ships with a demo pack and a config-driven model registry, so new models are data, not code.
+A Paper framework that turns BetterModel custom models into interactive blocks: solid hitboxes, furniture you can sit on, and a chest GUI to browse and place everything. Models are registered in YAML — no recompiling to add one.
 
 [Repository](https://github.com/rconpilot/ModelFramework) · [Release v1.1.1](https://github.com/rconpilot/ModelFramework/releases/tag/v1.1.1)
 
