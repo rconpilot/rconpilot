@@ -25,7 +25,7 @@ A Paper plugin whose shop prices move with real supply & demand, saturate agains
 
 ![PaperPilot Studio overview](https://rconpilot.github.io/paperpilot-studio.gif)
 
-An MCP server that lets AI agents run a Paper server safely — tiered tools, a command allowlist and confirmation gates, structured audit logs — plus Studio, a desktop cockpit for your server, players, and agent sessions. Built so an AI can operate a live server without being able to break it.
+An MCP server that lets AI agents run a Paper server safely — tiered tools, a command allowlist and a full audit log — plus Studio, its native Windows app with a copilot that drafts actions for approval before running them.
 
 [Repository](https://github.com/rconpilot/PaperPilot) · [Studio 2.1.0 (Tauri)](https://github.com/rconpilot/PaperPilot/releases/tag/studio-tauri-v2.1.0)
 
@@ -34,7 +34,7 @@ An MCP server that lets AI agents run a Paper server safely — tiered tools, a 
 
 ![ModelFramework demo](https://rconpilot.github.io/modelframework-demo.gif)
 
-A Paper framework that turns BetterModel custom models into interactive blocks: solid hitboxes, furniture you can sit on, and a chest GUI to browse and place everything. Models are registered in YAML — no recompiling to add one.
+A framework built on BetterModel that turns custom models into interactive Minecraft blocks — animations, interactions and configurable requirements, all defined in YAML.
 
 [Repository](https://github.com/rconpilot/ModelFramework) · [Release v1.1.1](https://github.com/rconpilot/ModelFramework/releases/tag/v1.1.1)
 
