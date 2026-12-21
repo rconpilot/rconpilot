@@ -39,6 +39,13 @@ A framework built on BetterModel that turns custom models into interactive Minec
 [Repository](https://github.com/rconpilot/ModelFramework) · [Release v1.1.1](https://github.com/rconpilot/ModelFramework/releases/tag/v1.1.1)
 
 
+### Blockbench Models Toolkit — Minecraft entity models from code, not clicks
+
+Build Minecraft entity models — geometry, textures, UV atlas and animations — from TypeScript scripts or plain JSON specs, no Blockbench in the loop; includes a geometric QA gate and headless previews.
+
+[Repository](https://github.com/rconpilot/Blockbench-Models-Toolkit-) · [Release v0.1.0](https://github.com/rconpilot/Blockbench-Models-Toolkit-/releases/tag/v0.1.0)
+
+
 ### MusicBot — a Discord-style music bot, inside Minecraft
 
 ![MusicBot demo](https://raw.githubusercontent.com/rconpilot/MusicBot/master/assets/demo.gif)
